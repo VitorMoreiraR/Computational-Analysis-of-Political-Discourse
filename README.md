@@ -4,7 +4,7 @@ Este repositório é composto pelos arquivos utilizados no desenvolvimento da pr
 
 ## Motivação
 
-Este trabalho tem como objetivo avaliar se os discursos dos deputados estão em consonância com suas proposições por meio da tarefa de Processamento de Linguagem Natural (PLN) denominada **similaridade semântica**.
+Este trabalho tem como objetivo avaliar se os discursos dos deputados federais estão em consonância com suas proposições por meio da tarefa de Processamento de Linguagem Natural (PLN) denominada **similaridade semântica**.
 
 ## Arquivos
 
